@@ -1,0 +1,4 @@
+console.log(10 / 4); // 2.5 (No integer truncation like Java!)
+console.log(10 % 3); // 1
+console.log("5" + 2); // "52" (+ concatenates if either side is a string)
+console.log("5" - 2); // 3 (- converts strings to numbers!)
