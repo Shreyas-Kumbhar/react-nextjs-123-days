@@ -14,3 +14,15 @@ for (const n of numbers) {
   sum += n;
 }
 console.log(sum);
+
+// Filtering Values Into a New Array:
+const scores = [45, 78, 92, 34, 60];
+const passed = [];
+for (const score of scores) {
+  if (score >= 50) {
+    passed.push(score);
+  }
+}
+console.log("Passed scores:", passed);
+// EXPECTED OUTPUT
+// Passed scores: [ 78, 92, 60 ]
