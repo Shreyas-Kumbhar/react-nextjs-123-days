@@ -5,3 +5,9 @@ function demo() {
     const blockVar = "only in if"; // Block scope
   }
 }
+
+const appName = "SpringTracker";
+function printApp() {
+  console.log(appName);
+}
+printApp(); // Expected Output: SpringTracker
