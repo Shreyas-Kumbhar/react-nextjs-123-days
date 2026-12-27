@@ -18,3 +18,6 @@ const student = {
   },
 };
 student.printSummary();
+
+// VERIFIED OUTPUT
+// Student: Ananya (Roll #104) | Course: Java & Spring Boot | Marks: 88
