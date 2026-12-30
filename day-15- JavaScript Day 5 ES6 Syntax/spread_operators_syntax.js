@@ -4,3 +4,18 @@ const frontend = ["HTML", "CSS", "JavaScript"];
 const fullStack = [...backend, ...frontend, "React"];
 console.log(backend);
 console.log(fullStack);
+
+//Copying and Merging Objects
+const obj = {
+  id: 1,
+  name: "Shreyas",
+  role: "Backend Engineer",
+};
+const obj2 = {
+  email: "kumbharshreyas07gmail.com",
+  phone: 9356465107,
+};
+const merge = { ...obj, ...obj2, salary: 700000 };
+console.log(obj);
+console.log(obj2);
+console.log(merge);
