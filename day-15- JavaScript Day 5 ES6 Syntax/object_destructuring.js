@@ -13,3 +13,6 @@ const arr = {
   location: "Kolhapur",
 };
 const { name, role: work, location = "Pune" } = arr;
+console.log(name);
+console.log(work);
+console.log(location);
