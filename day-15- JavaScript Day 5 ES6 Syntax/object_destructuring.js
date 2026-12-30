@@ -6,3 +6,10 @@
 //   outer: { inner },
 // } = obj; // Nested object
 // const fn = ({ key1, key2 = 0 } = {}) => {}; // Function parameters
+
+const arr = {
+  name: "Shreyas",
+  role: "Backend Engineering",
+  location: "Kolhapur",
+};
+const { name, role: work, location = "Pune" } = arr;
