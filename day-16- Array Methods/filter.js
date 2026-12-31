@@ -12,3 +12,10 @@ const user = [
 ];
 const filt = user.filter((u) => u.dept == "IT" && u.verified);
 console(filt);
+
+const str = ["a", "b", "c", "d"];
+const str2 = "e";
+const filtered = str.filter((s) =>
+  s.toLowerCase().includes(str2).toLowerCase(),
+);
+console.log(filtered);
