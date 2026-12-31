@@ -20,3 +20,11 @@ const updatedTodos = todos.map((t) => (t.id === 1 ? { ...t, done: true } : t));
 
 console.log(todos[0].done); // false (unchanged)
 console.log(updatedTodos[0].done); // true
+const todos = [
+  { id: 1, text: "Learn map", done: false },
+  { id: 2, text: "Learn filter", done: false },
+];
+const updatedTodos = todos.map((t) => (t.id === 1 ? { ...t, done: true } : t));
+
+console.log(todos[0].done); // false (unchanged)
+console.log(updatedTodos[0].done); // true
