@@ -8,3 +8,6 @@ const updated = arr.map((item) =>
 
 // Delete
 const deleted = arr.filter((item) => item.id !== targetId);
+
+const obj = { id: 1, user: "A" };
+const addExample = [...obj, { id: 2, user: "B" }];
