@@ -10,7 +10,7 @@ const user = [
   },
   { name: "B", dept: "IT", verified: false },
 ];
-const filt = user.filter((u) => u.dept == "IT" && u.verified);
+const filt = user.filter((u) => u.dept === "IT" && u.verified);
 console(filt);
 
 const str = ["a", "b", "c", "d"];
