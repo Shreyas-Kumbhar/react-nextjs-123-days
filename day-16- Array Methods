@@ -6,6 +6,14 @@ const doubled = arr.map((n) => n * 2);
 console.log(arr);
 console.log(double);
 
+//equivalent code
+const nums = [1, 2, 3, 4];
+const doubledA = [];
+for (let i = 0; i < nums.length; i++) {
+  doubledA.push(nums[i] * 2);
+}
+console.log(doubledA); // [2, 4, 6, 8]
+
 const user = [
   { name: "Shreyas", age: 22 },
   { name: "Siddhi", age: 20 },
