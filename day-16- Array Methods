@@ -5,3 +5,11 @@ const arr = [1, 2, 3, 4, 5];
 const doubled = arr.map((n) => n * 2);
 console.log(arr);
 console.log(double);
+
+const user = [
+  { name: "Shreyas", age: 22 },
+  { name: "Siddhi", age: 20 },
+];
+
+const names = user.map((u) => u.name);
+console.log(names);
