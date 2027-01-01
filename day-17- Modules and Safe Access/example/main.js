@@ -1,1 +1,3 @@
-console.log(username);
+import { greet } from "./greeting.js";
+
+greet();
