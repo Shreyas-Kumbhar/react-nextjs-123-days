@@ -5,3 +5,7 @@ setTimeout(() => {
 }, 2000);
 
 console.log("End");
+
+// Start
+// End
+// Inside timeout
