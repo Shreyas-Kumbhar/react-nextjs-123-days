@@ -15,3 +15,16 @@ getNumber().then((num) => {
 });
 
 console.log("Done");
+
+async function getUser() {
+  return {
+    id: 101,
+    name: "Shreyas",
+    role: "Java Developer",
+  };
+}
+
+getUser().then((user) => {
+  console.log(user.name);
+  console.log(user.role);
+});
